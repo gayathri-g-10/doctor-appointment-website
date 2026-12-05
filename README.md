@@ -17,7 +17,7 @@ HTML, CSS, JavaScript (no frameworks)
 Open `index.html` in any browser.
 
 ## Live link
-Add your Netlify or GitHub Pages link here.
+https://gayathri-g-10.github.io/doctor-appointment-website/
 
 ## Future scope
 Backend (Node.js + database), patient login, SMS/email reminders, online payment, admin dashboard.
