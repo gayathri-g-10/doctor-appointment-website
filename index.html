@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Carewell Clinic – Book an appointment</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <strong>Carewell Clinic</strong>
+    <button class="link" id="navToggle" type="button">My appointments (0)</button>
+  </header>
+
+  <main id="viewBrowse">
+    <section class="hero">
+      <h1>See a doctor this week.</h1>
+      <p>Choose a specialist, pick a time that suits you, and get your booking confirmed in under a minute.</p>
+    </section>
+    <div class="chips" id="chips" role="group" aria-label="Filter by specialty"></div>
+    <div class="docs" id="docs"></div>
+  </main>
+
+  <section id="viewBook" class="hidden" aria-live="polite">
+    <button class="link" id="back" type="button">‹ Back to doctors</button>
+    <div class="panel">
+      <h2 id="bookTitle"></h2>
+      <p id="bookSub" style="color:var(--muted);margin:0 0 12px"></p>
+      <label>Choose a date</label>
+      <div class="days" id="days"></div>
+      <label>Choose a time</label>
+      <div class="slots" id="slots"></div>
+      <div class="row">
+        <div><label for="pName">Full name</label><input id="pName" autocomplete="name"></div>
+        <div><label for="pPhone">Phone number</label><input id="pPhone" type="tel" autocomplete="tel"></div>
+      </div>
+      <label for="pReason">Reason for visit (optional)</label>
+      <textarea id="pReason" rows="2"></textarea>
+      <p class="err" id="err" role="alert"></p>
+      <div class="actions"><button class="btn" id="confirm" type="button">Confirm appointment</button></div>
+    </div>
+  </section>
+
+  <section id="viewMine" class="hidden">
+    <button class="link" id="back2" type="button">‹ Back to doctors</button>
+    <div class="panel">
+      <h2>My appointments</h2>
+      <div id="done" class="ok hidden"></div>
+      <div id="list"></div>
+    </div>
+  </section>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
